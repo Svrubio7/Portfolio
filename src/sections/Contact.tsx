@@ -129,7 +129,7 @@ export default function Contact() {
               /in/sergio-verdugo-rubio
             </p>
             <a
-              href="https://www.linkedin.com/in/sergio-verdugo-rubio-b54575210/"
+              href="https://www.linkedin.com/in/sergioverdugorubio/"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-4 inline-flex items-center gap-2 border border-trade-grid text-trade-text px-4 py-2 font-mono text-[12px] hover:border-trade-text hover:bg-trade-grid/50 transition-colors w-max"

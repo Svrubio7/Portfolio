@@ -147,7 +147,7 @@ export default function AnalystProfile() {
               📄 DOWNLOAD CV ↗
             </a>
             <a
-              href="https://www.linkedin.com/in/sergio-verdugo-rubio-b54575210/"
+              href="https://www.linkedin.com/in/sergioverdugorubio/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 border-2 border-ink text-ink px-5 py-3 font-mono text-[12px] tracking-wider hover:bg-ink hover:text-paper transition-colors"

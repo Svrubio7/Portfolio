@@ -327,12 +327,12 @@ export default function ProfilePage() {
                     github.com/Svrubio7
                   </a>
                   <a
-                    href="https://www.linkedin.com/in/sergio-verdugo-rubio-b54575210/"
+                    href="https://www.linkedin.com/in/sergioverdugorubio/"
                     className="block underline decoration-tribune-red decoration-2 underline-offset-2 hover:bg-tribune-red hover:text-paper transition"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    linkedin.com/in/sergio-verdugo-rubio
+                    linkedin.com/in/sergioverdugorubio
                   </a>
                 </span>
               </div>
